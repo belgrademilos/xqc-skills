@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Clanker Industries · Studio floor</title>
+<style>
+*{box-sizing:border-box}
+body{background:#121522;color:#fffcf1;font:15px/1.5 ui-monospace,monospace;margin:0;padding:4vw;overflow-wrap:anywhere}
+main{max-width:1120px;margin:auto}
+header,section{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header,.tag,.toggle,footer,section{font-size:13px;letter-spacing:.06em}
+header{color:#c6c6d7}b{color:#ffcd65}
+h1{font:900 clamp(34px,6vw,78px)/1 system-ui;letter-spacing:-.055em;margin:28px 0}
+section{justify-content:flex-start;border-block:1px solid #45485e;padding:14px 0;gap:24px}
+.working{--tone:#82caff}.done{--tone:#9aefb0}.blocked{--tone:#ff927f}.unknown{--tone:#cdc2ff}
+section span,.tag{color:var(--tone);font-weight:bold;text-transform:uppercase}
+article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:28px 0;align-items:start}
+details{background:#212538;border:1px solid #42475e;border-top:4px solid var(--tone);box-shadow:0 5px #090b13}
+summary{padding:18px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:hover,summary:focus-visible{background:#2c3148}
+svg{display:block;width:100%;max-width:220px;margin:14px auto;color:var(--tone);image-rendering:pixelated}
+strong{display:block;font:750 22px system-ui;letter-spacing:-.03em}
+.task{display:block;min-height:4.5em;margin:10px 0;color:#d3d6e6}
+.toggle{color:var(--tone)}.toggle:before{content:"+ "}[open] .toggle:before{content:"− "}
+p{margin:0;padding:18px;background:#171a29}
+footer{color:#bdc3db}
+</style>
+<svg style="display:none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="desk" viewBox="0 0 80 38">
+<g shape-rendering="crispEdges">
+<path fill="#393f57" d="M4 28h72v4H4zM8 32h4v6H8zM68 32h4v6h-4zM20 12h14v16H20z"/>
+<path fill="#0d1020" d="M15 6h22v13H15zM43 8h23v16H43zM52 24h5v4h-5z"/>
+<path fill="currentColor" d="M25 1h3v6h-3zM18 8h16v9H18zM22 20h9v7h-9zM33 24h7v3h-7zM45 10h19v12H45zM4 28h72v1H4z"/>
+<path fill="#171a29" d="M23 11h2v3h-2zM30 11h2v3h-2zM48 13h9v2h-9zM48 17h13v2H48z"/>
+<path fill="#f6dfb9" d="M11 22h6v6h-6zM9 23h2v4H9zM25 0h3v2h-3z"/>
+</g></symbol></svg>
+<main>
+<header><b>▦ CLANKER INDUSTRIES</b><span><!--stamp--></span></header>
+<h1>Where did my tokens go?</h1>
+<section aria-label="Desk counts"><!--totals--></section>
+<article><!--floor--></article>
+<footer>OFFLINE SNAPSHOT &nbsp; / &nbsp; Select a cubicle to inspect the receipts.</footer>
+</main></html>

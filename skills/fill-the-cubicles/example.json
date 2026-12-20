@@ -1,0 +1,9 @@
+{
+  "as_of": "Fictional demo · Friday, 4:59 PM",
+  "desks": [
+    {"name":"Physics","state":"done","task":"Stop the forklift entering orbit","receipt":"Demo run · 10 landings, 10 forklifts returned."},
+    {"name":"Audio","state":"working","task":"Audition 4 new bonks","receipt":"Reported · Take 2 currently leads. Headphones required."},
+    {"name":"Level design","state":"blocked","task":"Build the exit","receipt":"Waiting for management to decide which wall is final."},
+    {"name":"Management","state":"unknown","task":"Explain the token bill","receipt":"Last seen asking for another dashboard."}
+  ]
+}
