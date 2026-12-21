@@ -1,6 +1,6 @@
-# Clanker Management Suite
+# XQC Skills
 
-**Eleven agent skills for running a game studio entirely by yelling into a microphone.**
+**Eleven XQC-inspired agent skills. Run a game studio entirely by yelling into a microphone.**
 
 At 9:00 the CEO asked for a nicer jump. At 9:04 there were three physics departments. At 9:07 a heckler correctly identified that the floor was moving.
 
@@ -8,7 +8,7 @@ Welcome to management.
 
 ![Fictional office with four cubicles showing Physics verified, Audio cooking, Level design blocked and Management unknown](docs/office.png)
 
-An unofficial, fan-made collection inspired by [xQc's vibe coding sessions](https://www.youtube.com/playlist?list=PLDjvTChhIpl0). Built for coding agents that can read Markdown. Each skill works independently. The office renderer is optional.
+Based on [xQc's vibe coding sessions](https://www.youtube.com/playlist?list=PLDjvTChhIpl0). Built for coding agents that can read Markdown. Each skill works independently. The office renderer is optional.
 
 ## Your first shift
 
