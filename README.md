@@ -1,12 +1,12 @@
 # XQC Skills
 
+![XQC Skills banner showing xQc shouting into a microphone at a startled little computer](docs/xqc-skills.png)
+
 **Eleven XQC-inspired agent skills. Run a game studio entirely by yelling into a microphone.**
 
 At 9:00 the CEO asked for a nicer jump. At 9:04 there were three physics departments. At 9:07 a heckler correctly identified that the floor was moving.
 
 Welcome to management.
-
-![Fictional office with four cubicles showing Physics verified, Audio cooking, Level design blocked and Management unknown](docs/office.png)
 
 Based on [xQc's vibe coding sessions](https://www.youtube.com/playlist?list=PLDjvTChhIpl0). Built for coding agents that can read Markdown. Each skill works independently. The office renderer is optional.
 
@@ -35,6 +35,8 @@ For a second shift, try the same thing with the file for any department below. I
 | [Emergency Agent Meeting](skills/emergency-agent-meeting/SKILL.md) | Reconstructs the goal, finds conflicting work and identifies the next move. | “Nobody touch anything. Why do we have two backends for Pong?” |
 
 ## Tour the office
+
+![Fictional office with four cubicles showing Physics verified, Audio cooking, Level design blocked and Management unknown](docs/office.png)
 
 Run from the repository root with Python 3.9 or newer. The example is fictional. Select a desk to see the evidence behind its status.
 
